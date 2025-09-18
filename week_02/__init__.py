@@ -2,8 +2,7 @@
 When we create a Python package in PyCharm, we are actually creating
 a directory in the project that is intended to contain Python modules.
 
-A module in Python is a text file that ends in .py. This text file is
-usually called a Python source file. It contains Python code.
+A module in Python is a source file that ends in .py.
 
 For example, hello_world.py is the following things at the same time:
 
@@ -20,7 +19,4 @@ contain a file called __init__.py (we call it dunder init, or
 dunder init dunder where dunder means double underscore).
 
 Later this term I will show you what we can put in here!
-
-If you don't understand this now, don't stress out. I promise you will
-understand this completely by the end of the term!
 """
